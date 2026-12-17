@@ -3,30 +3,29 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const formula = `HOW TO USE: fill each [bracket] once; reuse the answers everywhere.
+const formula = `HOW TO USE: fill each [bracket] once. Only claim the teardown if you made it (10 min: screenshot their public [process], mark 3 leaks).
 
 SUBJECTS (pick one)
-1. [Company]: [result] without [trade-off]
-2. A fix for [pain] at [Company]
-3. How [peer] got [result]
-4. [Name], saw [trigger]
-5. 12 minutes, [Name]?
+1. Made this for [Company]
+2. [Name], 3 leaks in [process]
+3. Your [process], annotated
+4. [Company]'s [process] map
+5. Leak #1 costs [amount]?
 
-Hi [Name] — saw [trigger: hiring / new location / tool switch / post]. At that stage, [role] teams usually lose [time/money] to [pain], even when the current workaround looks fine.
+Hi [Name] — I mapped how [Company] handles [process: onboarding / follow-ups / checkout] from outside and marked 3 spots where [time/money] leaks. Notes stand alone, no pitch attached.
 
-[Product] helps [role] get [result] by [how it works]. [peer] saw [proof: number + timeframe] doing exactly that.
+[Product] fixes leak #1 by [how it works]. [peer] got [proof: number + timeframe] that way, without [trade-off].
 
-Open to a 12-minute look this week? Reply "yes" for two times, or "no" and I'll close the loop.
+Reply "send" for the one-page teardown — no call, no deck. Reply "pass" and I delete it.
 
 — [Your name]
+PS Not yours? Name who owns [process]; I'll send it there instead.
 
-PS Not yours? Name who owns [pain] and I'll leave you alone.
-
-FOLLOW-UP (day 3)
-[Name], quick bump. If [pain] is live, reply "send" for the 3-line breakdown, no call needed. If not, "later" works — I'll check back next quarter.
+FOLLOW-UP (day 4)
+[Name], teardown's still here. "send" = yours today; "pass" = deleted, loop closed.
 
 BREAKUP (day 10)
-Last note, [Name]: should I close the loop, or is [pain] worth one look next quarter?`;
+Last note, [Name]: send the teardown, or bin it? Either answer works.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", formula + "\n", "utf8");
